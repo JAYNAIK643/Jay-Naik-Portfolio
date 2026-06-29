@@ -1,0 +1,62 @@
+JAY NAIK  
+MERN Stack Developer | Full Stack Web Developer  
+jaynaik419@gmail.com  | +91-9307707643  | Linkdin  
+ 
+CAREER  OBJECTIVE   
+Full Stack Web Developer seeking an opportunity to utilize technical, communication, and problem -solving skills to contribute to 
+organizational growth while continuously learning and improving in a professional environment.  
+TECHNICAL  SKILLS   
+Programming Languages : 
+Java (Core Java, OOP), 
+JavaScript  
+Tools & Technologies : VS 
+Code, Git, GitHub, MongoDB 
+Compass, NPM, Chrome Dev 
+Tools  Frontend Technologies : 
+React.js, HTML5, CSS3, 
+Tailwind CSS, GSAP  
+Soft Skills : Communication 
+Skills, Problem Solving, 
+Team Collaboration, 
+Adaptabilit i Backend Technologies : 
+Node.js, Express.js, SQL, 
+MongoDB, Mongoose, 
+RESTful APIs, JWT, 
+Middleware  
+Cloud & DevOps : Docker, 
+Kubernetes, CI/CD (GitHub 
+Actions)  Data Structures & Algorit hms : 
+Arrays, Strings, Linked List, 
+Stack, Queue  
+WORK  EXPERIENCE   
+NEU AI Labs 
+Virtual  Internship  Web Development  Intern  
+ I gained practical experience in building user interfaces, managing databases, and integrating 
+APIs.  
+ This opportunity helped me strengthen my skills in full -stack development and understand how 
+to contribute to real -world software projects.  
+ I have also worked on the basic and high level projects during the internship . Learned version 
+control using  Git and collaborated on projects via GitHub.  
+ Built a mini full -stack project as part of the internship task, applying all the skills learned.  01/2025  – 02/2025  
+PROJECT  EXPERIENCE   
+Grievance  Redressal  System  – Smart  City 
+ Developed a Smart City grievance system  to allow citizens to submit and track complaints online.  
+ Built the frontend using React.js  and created a responsive and user -friendly interface.  
+ Developed the backend using Node.js, Express.js, and MongoDB  for c omplaint data management.  
+ Implemented voice -based complaint submission using Web Speech API.  
+ Integrated AI-based complaint categorization and sentiment analysis  to improve complaint handling.  
+ Created admin dashboards for Ward Admin and City  Admin  to manage  and monitor complaints.  
+ Added analytics dashboard to track complaint status and performance insights.  
+ Implemented secure authentication with JWT and Two -Factor Authentication (2FA).  
+CERTIFICATIONS   
+Data Structures & 
+Algorithms with Java  Web Development Intern  
+- NEU AI Labs  Full Stack Web 
+Development  
+EDUCATION   
+ B.E - Information Technology   |   SPPU    |   SGPA: 8.40  
+ HSC   |   12th    |  86.50 %  
+ SSC   |    10th    |   84.60%  
+Achievements   
+• Two -time college -level and one -time district -level chess champion . 
+ 
